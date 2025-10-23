@@ -1,0 +1,24 @@
+  .stats-card {
+    margin-top: 10px;
+    margin-bottom: 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+
+  .stats-item {
+    margin-top: 20px;
+    margin-bottom: -30px;
+  }
+
+  .attribute {
+    margin-left: 4px;
+    padding-right: 4px;
+    padding-top: 6px;
+  }
+
+  .value {
+    margin: 0;
+    font-size: 2.4em;
+    font-weight: bolder;
+  }
